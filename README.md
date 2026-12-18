@@ -143,6 +143,7 @@ Self-hosted cloud platform **GamjaBox**와 알고리즘 학습 플랫폼 **Gamja
 
 ### Certification
 
+- **정보처리기사** — 2026.12.18 최종합격
 - **SQLD** — SQL Developer
 
 </details>
